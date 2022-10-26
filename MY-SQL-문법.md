@@ -23,13 +23,7 @@ PRIMARY KEY(BNO)
 );
 
 
-
-
-</div>
-</details>
-
-
-### xml 생성시 
+### xml
    <insert id="insert">
 	   INSERT INTO MP_BOARD(    
 	   					       TITLE 
@@ -41,6 +35,12 @@ PRIMARY KEY(BNO)
 	                 		  , #{writer}  )
    
    </insert>
+
+</div>
+</details>
+
+
+
 
 
 
