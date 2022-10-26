@@ -78,11 +78,6 @@ PRIMARY KEY(BNO)
 
 
 
-
-<br/>
-
-
-
 <!-- jquery를 불러옵니다. jquery.com download 페이지를 참조해주세요 -->
 <script src="//code.jquery.com/jquery-1.11.3.min.js"></script>
 <script src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
@@ -94,13 +89,14 @@ window.onload = function(){
 //전체주소
 console.log("url : "+$(location).attr('href'));
 
-<br/>
+
+
 //http:, localhost:port번호, index.html ?test=tttt 순으로 나누어져 있습니다.
 console.log("url : "+$(location).attr('protocol')+"//"+$(location).attr('host')+""+$(location).attr('pathname')+""+$(location).attr('search'));
 }
 </script>
 
-<br/>
+
 
 </div>
 </details>
