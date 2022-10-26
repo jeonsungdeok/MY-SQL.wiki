@@ -7,7 +7,7 @@
 
 
 
-### <details>
+<details>
 <summary>MY SQL 쿼리 생성시</summary>
 <div markdown="1">
 
@@ -41,7 +41,7 @@ PRIMARY KEY(BNO)
 
 
 
-
+<br/>
 
 
 ## 댓글기능 SQL 설정
