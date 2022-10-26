@@ -78,13 +78,16 @@ PRIMARY KEY(BNO)
 
 
 
+
 <br/>
+
+
 
 <!-- jquery를 불러옵니다. jquery.com download 페이지를 참조해주세요 -->
 <script src="//code.jquery.com/jquery-1.11.3.min.js"></script>
 <script src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
 
-br</>
+<br/>
 
 <script>
 window.onload = function(){
