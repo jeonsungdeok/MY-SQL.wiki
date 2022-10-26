@@ -1,4 +1,4 @@
-# 게시판 자동 넘버
+## 게시판 자동 넘버
 
 ### 게시판 자동으로 넘버값 지정 방법
 *  BNO INT NOT NULL AUTO_INCREMENT
@@ -44,25 +44,26 @@ PRIMARY KEY(BNO)
 <br/>
 
 
-## 댓글기능 SQL 설정
-### 오라클 사용시
-create table mp_reply (
-    bno number not null,
-    rno number not null,
-    content varchar2(1000) not null,
-    writer varchar2(50) not null,
-    regdate date default sysdate,
-    primary key(bno, rno)
-);
+## Like 검색 처리 방법
 
-alter table mp_reply add constraint mp_reply_bno foreign key(bno)
-references mp_board(bno);
 
-create sequence mp_reply_seq START WITH 1 MINVALUE 0;
+<details>
+<summary>MyBatis Like 검색 처리</summary>
+<div markdown="1">
 
-commit;
+[MySQL]title like CONCAT('%',#{keyword},'%')
+<br/>
 
-###  MY-SQL 변경시
+[Oracle]title like '%' ||  #{keyword} || '%'
+<br/>
+
+[MSSQL]title like '%' + #{keyword} + '%'
+<br/>
+
+
+</div>
+</details>
+
 
 
 
