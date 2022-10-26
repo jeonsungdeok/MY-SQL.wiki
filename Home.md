@@ -1,1 +1,1 @@
-Welcome to the MY-SQL wiki!
+### ORACLE 와 MY SQL 차이점
