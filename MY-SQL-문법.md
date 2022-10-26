@@ -6,8 +6,13 @@
 * 사용 XML에서는 BNO 의 설정을 안한다 자동으로 들어가기 때문
 
 
-### 쿼리 생성시
-ex//
+
+<details>
+<summary>MY SQL 쿼리 생성시</summary>
+<div markdown="1">
+
+
+
 CREATE TABLE MP_BOARD(
 BNO INT NOT NULL AUTO_INCREMENT,
 TITLE VARCHAR(100)     NOT NULL,
@@ -16,6 +21,13 @@ WRITER VARCHAR(100)    NOT NULL,
 REGDATE DATETIME DEFAULT CURRENT_TIMESTAMP,
 PRIMARY KEY(BNO)
 );
+
+
+
+
+</div>
+</details>
+
 
 ### xml 생성시 
    <insert id="insert">
