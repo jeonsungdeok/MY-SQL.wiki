@@ -7,8 +7,8 @@
 
 
 
-<details>
-### <summary>MY SQL 쿼리 생성시</summary>
+### <details>
+<summary>MY SQL 쿼리 생성시</summary>
 <div markdown="1">
 
 
