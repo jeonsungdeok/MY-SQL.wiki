@@ -1,9 +1,9 @@
 # 게시판 자동 넘버
 
 ### 게시판 자동으로 넘버값 지정 방법
- BNO INT NOT NULL AUTO_INCREMENT
+ *BNO INT NOT NULL AUTO_INCREMENT
 
-사용 XML에서는 BNO 의 설정을 안한다 자동으로 들어가기 때문
+*사용 XML에서는 BNO 의 설정을 안한다 자동으로 들어가기 때문
 
 
 ### 쿼리 생성시
