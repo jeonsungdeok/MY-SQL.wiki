@@ -46,18 +46,21 @@ PRIMARY KEY(BNO)
 
 ## Like 검색 처리 방법
 
+오라클 쿼리
+
+문자열을 합칠 때 || 대신 
 
 <details>
 <summary>MyBatis Like 검색 처리</summary>
 <div markdown="1">
 
-[MySQL]title like CONCAT('%',#{keyword},'%')
+[MySQL]    title like CONCAT('%',#{keyword},'%')
 <br/>
 
-[Oracle]title like '%' ||  #{keyword} || '%'
+[Oracle]   title like '%' ||  #{keyword} || '%'
 <br/>
 
-[MSSQL]title like '%' + #{keyword} + '%'
+[MSSQL]    title like '%' + #{keyword} + '%'
 <br/>
 
 
