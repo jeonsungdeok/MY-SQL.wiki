@@ -67,6 +67,7 @@ PRIMARY KEY(BNO)
 </div>
 </details>
 
+<br/>
 
 ## $ 인식 불가
 * jsp파일 맨위에 jquery를 불러오는 소스를 추가
@@ -75,7 +76,9 @@ PRIMARY KEY(BNO)
 <summary> jquery를 불러오는 소스 추가</summary>
 <div markdown="1">
 
-<head>
+
+
+<head> 사이 추가  </head>
 
 <!-- jquery를 불러옵니다. jquery.com download 페이지를 참조해주세요 -->
 <script src="//code.jquery.com/jquery-1.11.3.min.js"></script>
@@ -91,7 +94,7 @@ console.log("url : "+$(location).attr('protocol')+"//"+$(location).attr('host')+
 }
 </script>
 
-</head>
+
 
 </div>
 </details>
