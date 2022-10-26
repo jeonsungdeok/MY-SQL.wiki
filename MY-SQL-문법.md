@@ -8,7 +8,7 @@
 
 
 <details>
-<summary>MY SQL 쿼리 생성시</summary>
+<summary>MY SQL 쿼리 생성 방법</summary>
 <div markdown="1">
 
 
