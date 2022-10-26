@@ -46,9 +46,9 @@ PRIMARY KEY(BNO)
 
 ## Like 검색 처리 방법
 
-오라클 쿼리
+* 오라클 쿼리
 
-문자열을 합칠 때 || 대신 
+* 문자열을 합칠 때 || 대신 
 
 <details>
 <summary>MyBatis Like 검색 처리</summary>
